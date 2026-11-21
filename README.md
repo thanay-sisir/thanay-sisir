@@ -32,6 +32,6 @@ Got a performance fix merged that vectorizes the maze-loss masking in PyTorch, r
 
 ## Find me
 
-[Portfolio](https://thanaysisir.vercel.app/index.html) · [X](https://x.com/ThanaysisirA) · anabathula.thanaysisir@gmail.com
+[Portfolio](https://anabathula.com) · [X](https://x.com/ThanaysisirA) · anabathula.thanaysisir@gmail.com
 
 Outside of work, I like trying new AI tools as they launch, because they take care of the repetitive stuff and leave more time for the work that actually matters.
