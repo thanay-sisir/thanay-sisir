@@ -6,4 +6,4 @@ I contribute to open-source projects rather than writing papers, and I see that 
 
 I write frontier AI articles on X when I find time. Much of the detail is on my website, so feel free to check it out.
 
-[Website](https://anabathula.com) · [X](https://x.com/ThanaysisirA) · anabathula.thanaysisir@gmail.com
+[Website](https://anabathula.com) · [X](https://x.com/ThanaysisirA) 
